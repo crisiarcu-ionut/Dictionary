@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Dictionary</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="bg-dark text-light text-center">
+        <header>
+            <h1>Dictionary</h1>
+        </header>
+        <form id="input" name="input" class="m-5">
+            <div class="input-group w-50">
+                <input type="text" id="input-word" placeholder="Word" class="form-control bg-dark text-light">
+                <input type="button" class="btn btn-secondary me-1" onclick="addWord()" value="Add Word">
+                <input type="button" class="btn btn-secondary" onclick="searchWord()" value="Search">
+            </div>
+        </form>
+        <h3 id="result" class="text-center text-success visually-hidden"></h3>
+        <div class="d-flex flex-column text-center">
+            <h6>Word List:</h6>
+            <ol id="words" class="w-25 mx-auto p-0">
+            </ol>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
